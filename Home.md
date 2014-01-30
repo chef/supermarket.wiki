@@ -1,5 +1,7 @@
 Welcome to the supermarket wiki!
 
+There is not much here currently. Below you will find a list of gists where thoughts and approaches are documented. Feel free to leave comments and share your thoughts.
+
 Gist surrounding Super Market discussion:
 
 * [Curry research](https://gist.github.com/brettchalupa/52a3d6f30d63ceca618a)
