@@ -1,7 +1,5 @@
 # Curry Notes and Findings
 
-:sparkles:
-
 [Flow diagram of the process.](https://docs.google.com/drawings/d/1IAmkSYxzNm_x9p86pFgxcBsTdyrFfPGa6nUBOZfv5Sk/edit?usp=sharing) <- __Read this first before continuing please.__
 
 * We will want to [create a hook](http://developer.github.com/v3/repos/hooks/#create-a-hook) for each repository that needs to get hit up when a PR is opened - we talked about setting these in ENV variables or creating and interface for managing them
