@@ -1,6 +1,6 @@
-# Curry Notes and Findings
+# Curry
 
-[Flow diagram of the process.](https://docs.google.com/drawings/d/1IAmkSYxzNm_x9p86pFgxcBsTdyrFfPGa6nUBOZfv5Sk/edit?usp=sharing) <- __Read this first before continuing please.__
+Curry checks that committers in a Pull Request have signed Chef's CLA in Super Market.
 
 ## Intro
 
@@ -13,6 +13,8 @@ Major parts of Curry include:
 * Commenting on Pull Requests based upon the committer(s) CLA verification status.
 * Opening a ticket in the ticket tracking system with the information surrounding the Pull Request.
 * If committer(s) had not signed a CLA when the Pull Request was opened but sign a CLA, Super Market will leave another comment in the Pull Request letting Chef Inc. know that a committer has signed a CLA (and what committers still need to sign a CLA).
+
+[Flow diagram of the process.](https://docs.google.com/drawings/d/1IAmkSYxzNm_x9p86pFgxcBsTdyrFfPGa6nUBOZfv5Sk/edit?usp=sharing)
 
 ## Information
 
