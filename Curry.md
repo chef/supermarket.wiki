@@ -1,4 +1,6 @@
-# Curry Notes and Findings :sparkles:
+# Curry Notes and Findings
+
+:sparkles:
 
 [Flow diagram of the process.](https://docs.google.com/drawings/d/1IAmkSYxzNm_x9p86pFgxcBsTdyrFfPGa6nUBOZfv5Sk/edit?usp=sharing) <- __Read this first before continuing please.__
 
