@@ -6,7 +6,7 @@ The Supermarket cookbook [lives in its own repo]
 1. Clone the Supermarket cookbook.
 
   ```
-  $ git clonehttps://github.com/opscode-cookbooks/supermarket.git
+  $ git clone https://github.com/opscode-cookbooks/supermarket.git
   ```
 
 1. Upload the supermarket cookbook to your Chef server.
