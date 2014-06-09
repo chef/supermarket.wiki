@@ -1,8 +1,8 @@
-These are the various background jobs that get run on a regular schedule using [Sidetiq](https://github.com/tobiassvn/sidetiq).
+These are the various background jobs that get run on a regular schedule using [Sidetiq](https://github.com/tobiassvn/sidetiq). These workers live in [app/workers](https://github.com/opscode/supermarket/tree/master/app/workers).
 
 ## OAuth Token Refresher
 
-[to be documented]
+OAuth tokens for user authentication from oc-id expire. This work runs to refresh the OAuth tokens.
 
 ## Sitemap Refresher
 
