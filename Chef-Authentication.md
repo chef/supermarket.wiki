@@ -1,1 +1,1 @@
-[add info about oc-id and supermarket authentication here]
+Supermarket uses [oc-id](https://id.opscode.com), a Chef Identity Service, to handle accounts and authentication. It allows users to have one account across multiple Chef applications.
