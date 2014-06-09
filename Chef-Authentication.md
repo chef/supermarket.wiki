@@ -1,0 +1,1 @@
+[add info about oc-id and supermarket authentication here]
