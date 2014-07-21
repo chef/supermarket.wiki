@@ -9,3 +9,5 @@ When a repository is added, Curry will evaluate and annotate all existing open p
 Whenever a user on Supermarket becomes authorized to contribute, Curry checks if that user has any open pull requests on the repositories that Curry subscribes to. If that person is a committer on any open pull requests, Curry will re-evaluate those pull requests.
 
 If a committer in a pull request does not have a verified email address, Curry will leave a comment on the pull request stating so. At that point, that committer will need to be manually verified.
+
+![Curry Actions](http://imgh.us/curry_actions.svg)
