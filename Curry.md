@@ -11,4 +11,8 @@ Whenever a user on Supermarket becomes authorized to contribute, Curry checks if
 
 If a committer in a pull request does not have a verified email address, Curry will leave a comment on the pull request stating so. At that point, that committer will need to be manually verified.
 
+## Diagram
+
+Below is a diagram in mind map form of Curry's decision-making process. The raw mind map can be found [in Trello](https://trello.com/c/PeJhrjVC).
+
 [![Curry Actions](http://imgh.us/curry_actions.svg)](http://imgh.us/curry_actions.svg)
