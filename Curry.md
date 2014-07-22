@@ -1,8 +1,9 @@
 Curry is the part of Supermarket that watches and evaluates pull requests on GitHub repositories. It helps automate the process of checking to see if contributors to Chef Software Inc.'s open source projects are authorized to do so. A user is authorized to contribute if they have signed the ICLA or are part of their company's CCLA signature.
 
-Supermarket admins can add repositories for Curry to watch. This is accessed via the drop down menu nav in the upper right corner of the user interface.
+Supermarket admins can add GitHub repositories for Curry to watch. This is accessed via the drop down menu nav in the upper right corner of the user interface.
 
-Curry subscribes to repositories on GitHub in order to determine if any committers in a pull request are authorized to contribute. By adding a repository, Curry will be notified whenever a pull request is opened or updated. Curry will then leave a comment with the list of committers who are not authorized to contribute and need to sign a CLA. If all is well, Curry will add a label to the pull request letting you know all committers have signed a CLA.
+For each repository it watches, Curry subscribes to "pull_request" events in the repository's PubSubHubbub hub.
+Whenever a pull request is opened or updated, GitHub sends Supermarket a request with basic information regarding the action. Curry processes the action by first checking to see if all commit authors on the Pull Request are authorized to contribute. If so, Curry adds a label to the Pull Request indicating as much. Otherwise, Curry leaves a comment with the list of commit authors who are not authorized to contribute and a link to information on Chef Software, Inc.'s CLA.
 
 When a repository is added, Curry will evaluate and annotate all existing open pull requests on the repository. Evaluating an existing repository will do the same.
 
