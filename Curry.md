@@ -1,4 +1,4 @@
-Curry is the part of Supermarket that watches and evaluates pull requests on GitHub repositories. It helps automate the process of checking to see if contributors to Chef Software Inc.'s are authorized to do so. A user is authorized to contribute if they have signed the ICLA or are part of their company's CCLA signature.
+Curry is the part of Supermarket that watches and evaluates pull requests on GitHub repositories. It helps automate the process of checking to see if contributors to Chef Software Inc.'s open source projects are authorized to do so. A user is authorized to contribute if they have signed the ICLA or are part of their company's CCLA signature.
 
 Supermarket admins can add repositories for Curry to watch. This is accessed via the drop down menu nav in the upper right corner of the user interface.
 
