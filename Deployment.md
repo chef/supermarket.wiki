@@ -43,3 +43,13 @@ The Supermarket cookbook [lives in its own repo]
   $ ssh some-user@someserver.com
   $ chef-client
   ```
+
+## Feature Flags
+
+There are various feature flags within Supermarket to enable/disable different features within Supermarket. When enabled, set to `"true"`, those features will be present in the app.
+
+Here is the list of feature flags and what they do:
+
+- `TOOLS_ENABLED`, default `true` - displays the UI for adding, viewing and managing Tools
+- `JOIN_CCLA_ENABLED`, default `true` - displays the UI for requesting to join and managing requests to join an Organization
+- `NO_CRAWL`, default `false` - adds the meta tag for robots/spiders to not crawl and index Supermarket
