@@ -44,6 +44,69 @@ The Supermarket cookbook [lives in its own repo]
   $ chef-client
   ```
 
+## Testing The Deployment
+
+1. Using the [knife-supermarket](https://github.com/cwebberOps/knife-supermarket) plugin, try to upload a new cookbook to your Supermarket.
+
+  Make sure your `knife.rb` has `knife[:supermarket_site]` set to the url of your supermarket server.
+  For safety's sake, use a new cookbook. (You don't accidently want to upload a company cookbook to supermarket.getchef.com!)
+  ```
+  $ berks cookbook my-face
+  ...
+  $ knife supermarket share my-face Other
+  Generating metadata for my-face from /var/folders/m6/y11btst14nx39fkfnbhh2zp00000gn/T/chef-my-face-build20140922-6969-klaeqt/my-face/metadata.rb
+  Making tarball my-face.tgz
+  Upload complete!
+  ```
+1. Make sure you can see the cookbook you just uploaded.
+
+  ```
+  $ knife supermarket show my-face
+  average_rating:     
+  category:           Other
+  created_at:         2014-09-22T19:37:57.205Z
+  deprecated:         false
+  description:        Installs/Configures my-face
+  external_url:       
+  foodcritic_failure: 
+  latest_version:     http://supermarket.example.com/api/v1/cookbooks/my-face/versions/0.1.0
+  maintainer:         echohack
+  metrics:
+    downloads:
+      total:    0
+      versions:
+        0.1.0: 0
+    followers: 0
+  name:               my-face
+  updated_at:         2014-09-22T19:37:57.179Z
+  versions:           http://supermarket.example.com/api/v1/cookbooks/my-face/versions/0.1.0
+  ```
+1. Add your supermarket server to your Berksfile and add the cookbook you just uploaded as a dependency of another cookbook. Then `berks install`.
+
+ `my-other-face > Berksfile`
+
+  ```
+  source 'https://supermarket.example.com'
+  source 'https://supermarket.getchef.com'
+
+  metadata
+  ```
+  
+  `my-other-face > metadata.rb`
+
+  ```
+  name 'my-other-face'
+  maintainer 'my-other-face'
+  maintainer_email 'my-other-face@example.com'
+  license 'All rights reserved'
+  description 'Installs/Configures my-other-face.'
+  long_description 'Installs/Configures my-other-face.'
+  version '0.0.1'
+
+  depends 'my-face', '~> 0.0.1'
+  ```
+`$ berks install`
+
 ## Feature Flags
 
 There are various feature flags within Supermarket to enable/disable different features within Supermarket. When enabled, set to `"true"`, those features will be present in the app.
