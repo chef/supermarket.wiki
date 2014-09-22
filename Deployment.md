@@ -49,6 +49,9 @@ The Supermarket cookbook [lives in its own repo]
 1. Using the [knife-supermarket](https://github.com/cwebberOps/knife-supermarket) plugin, try to upload a new cookbook to your Supermarket.
 
   Make sure your `knife.rb` has `knife[:supermarket_site]` set to the url of your supermarket server.
+
+  `knife[:supermarket_site] = 'https://supermarket.example.com'`
+
   For safety's sake, use a new cookbook. (You don't accidently want to upload a company cookbook to supermarket.getchef.com!)
   ```
   $ berks cookbook my-face
