@@ -44,6 +44,8 @@ The Supermarket cookbook [lives in its own repo]
   $ chef-client
   ```
 
+1. [Configure authentication with Chef identity](https://github.com/opscode/supermarket/wiki/Chef-Authentication)
+
 ## Testing The Deployment
 
 1. Using the [knife-supermarket](https://github.com/cwebberOps/knife-supermarket) plugin, try to upload a new cookbook to your Supermarket.
