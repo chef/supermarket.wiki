@@ -21,7 +21,7 @@ The Supermarket cookbook [lives in its own repo]
   $ knife bootstrap someserver.com -u some-user -N some-node
   ```
 
-1. Change the defaults in `chef/data_bags/apps/supermarket.json` and upload this databag to your Chef server.
+1. Change the defaults in `chef/data_bags/apps/supermarket.json` and upload this databag to your Chef server. [Supermarket Configuration Docs](https://github.com/opscode/supermarket/blob/master/docs/CONFIGURING.md)
 
   ```
   $ knife data bag from file apps path-to-supermarket-repo/chef/data_bags
