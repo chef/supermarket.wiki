@@ -30,6 +30,7 @@ WORK ITEM: Need to understand which of the functional verifications need to happ
   5. special case: no s3, multiple app servers (because w/o s3, it saves it locally)
   6. supermarket.json loading *after* default generated config
   7. filepath for cookbook storage
+  8. search 
  
 # docs validation
 
