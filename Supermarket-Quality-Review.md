@@ -1,9 +1,8 @@
-# What is the explicit set of artifacts required before we can release?
+# abstract release requirements
 
  - software packages, all platforms
- - documentation: docs.opscode.com
- - documentation: readme, etc
- - release blogpost + email
+ - documentation: docs.opscode.com, readme
+ - communication: emails, blogposts, marketing
 
 # installation validation:
   - RHEL 5,6
