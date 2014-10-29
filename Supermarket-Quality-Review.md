@@ -44,5 +44,5 @@ WORK ITEM: Need to understand which of the functional verifications need to happ
 
  - browserstack
  - sauce
-
+ - initial selenium tests written and in repo
 needs definition.  we at least need a tooling run for low hanging (and embarrassing) fruit  (xenu, fiddler, devtools, yslow)
