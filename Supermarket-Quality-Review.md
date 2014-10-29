@@ -8,7 +8,7 @@
   - RHEL 5,6
   - Ubuntu 10.04, 12.04, 14.04
 
-# functional 
+# holistic  
   1. ctl-test
   2. service validation
   3. logging validation
