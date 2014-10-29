@@ -3,6 +3,7 @@
  - software packages, all platforms
  - documentation: docs.opscode.com, readme
  - communication: emails, blogposts, marketing
+ - user feedback loops : bugs, questions, feedback
 
 # installation validation:
   - RHEL 5,6
