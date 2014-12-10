@@ -6,6 +6,6 @@ OAuth tokens for user authentication from oc-id expire. This work runs to refres
 
 ## Sitemap Refresher
 
-There is a Sidetiq job that gets run daily at midnight which refreshes
+There is a Sidekiq job that gets run daily at midnight which refreshes
 Supermarket's sitemap. It uses the
 [sitemap_generator](https://github.com/kjvarga/sitemap_generator) gem.
