@@ -1,4 +1,4 @@
-These are the various background jobs that get run on a regular schedule using [Sidetiq](https://github.com/tobiassvn/sidetiq). These workers live in [app/workers](https://github.com/opscode/supermarket/tree/master/app/workers).
+These are the various background jobs that get run on a regular schedule using [Sidetiq](https://github.com/tobiassvn/sidetiq). These workers live in [app/workers](https://github.com/chef/supermarket/tree/master/src/supermarket/app/workers).
 
 ## OAuth Token Refresher
 
