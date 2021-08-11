@@ -73,6 +73,18 @@ Supermarket has switched from a full installation of EOL NodeJS 0.10 to an embed
 
 With the removal of the full NodeJS runtime from Supermarket it is also no longer necessary to bundle Python 2.7 as part of Supermarket. This resolves multiple CVEs and reduces the overall attack surface.
 
-#### Nginx
+#### Nginx 1.20.1
 
 Nginx has been updated from 1.18 to 1.20.1. This new release includes significant performance improvements, bugfixes and a fix for CVE-2021-23017.
+
+#### Nokogiri 1.12.3
+
+Nokogiri has been updated from 1.11.1 to 1.12.3 to resolve the following CVEs:
+
+- CVE-2019-20388
+- CVE-2020-24977
+- CVE-2021-3517
+- CVE-2021-3518
+- CVE-2021-3537
+- CVE-2021-3541
+
