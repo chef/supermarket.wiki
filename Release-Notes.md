@@ -11,6 +11,10 @@ This page stores work in progress release notes for Supermarket
 
 - Product names in Supermarket have been updated to match current product names.
 - Deprecated cookbooks will now show at the bottom of search results.
+- Links to EOL Chef Provisioning drivers have been removed from the Tools tab.
+- Error messages have been improved when some, but not all of the required S3 environmental variables are set.
+- Links to `botbotirc` have been removed as this service is no longer operational.
+- The preset list of platforms in search filters has been updated to include only common platforms.
 
 ### Packaging
 
