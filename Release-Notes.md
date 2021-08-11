@@ -15,15 +15,15 @@ This page stores work in progress release notes for Supermarket
 
 ### Packaging
 
-### Reduced Package Size
+#### Reduced Package Size
 
 The package size of Supermarket has been reduced by X% by removing excessive Ruby and NodeJS dependencies and better cleaning up files within our packages.
 
-### RPM Package Digests
+#### RPM Package Digests
 
 The file digest in Chef Infra Server RPM packages has been updated from MD5 to SHA256 to prevent failures installing on some FIPS-enabled systems.
 
-### Ubuntu FIPS Support
+#### Ubuntu FIPS Support
 
 Our Ubuntu packages are now FIPS compliant for all your FedRAMP needs.
 
