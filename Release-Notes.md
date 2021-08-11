@@ -33,6 +33,10 @@ We improved our RHEL 8 packages with additional RHEL 8 optimizations and EL8 in 
 
 ### Security
 
+#### Redirection Improvements
+
+Supermarket now includes improved validation within URL redirects to avoid potential spoofing.
+
 #### Rails 6.1.4
 
 The rails engine that powers Supermarket has been updated from 5.2.4.4 to 6.1.4. This new release adds significant new capabilities to the rails that will enable future development work. It also resolves the following CVEs:
