@@ -29,6 +29,14 @@ The file digest in Chef Infra Server RPM packages has been updated from MD5 to S
 
 The rails engine that powers Supermarket has been updated from 5.2.4.4 to 6.1.4. This new release adds significant new capabilities to the rails that will enable future development work. It also resolves the following CVEs:
 
+- CVE-2021-22903
+- CVE-2021-22902
+- CVE-2021-22904
+- CVE-2021-22885
+- CVE-2021-22881
+- CVE-2021-22880
+- CVE-2020-8166
+
 #### Ruby 2.7.4
 
 Ruby has been updated from 2.6.6 to 2.7.4 to improve performance and resolve the following CVEs:
