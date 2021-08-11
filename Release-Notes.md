@@ -19,6 +19,10 @@ This page stores work in progress release notes for Supermarket
 
 The package size of Supermarket has been reduced by X% by removing excessive Ruby and NodeJS dependencies and better cleaning up files within our packages.
 
+### RPM Package Digests
+
+The file digest in Chef Infra Server RPM packages has been updated from MD5 to SHA256 to prevent failures installing on some FIPS-enabled systems.
+
 ### Security
 
 #### Rails 6.1.4
@@ -28,6 +32,12 @@ The rails engine that powers Supermarket has been updated from 5.2.4.4 to 6.1.4.
 #### Ruby 2.7.4
 
 Ruby has been updated from 2.6.6 to 2.7.4 to improve performance and resolve the following CVEs:
+
+- CVE-2020-25613
+- CVE-2021-28965
+- CVE-2021-31810
+- CVE-2021-32066
+- CVE-2021-31799
 
 #### PostgreSQL 9.3.25
 
