@@ -5,7 +5,6 @@ This page stores work in progress release notes for Supermarket
 ### Bug Fixes
 
 - Updated the Octokit gem for interacting with GitHub to avoid deprecation e-mails from GitHub and failures running cookbook quality metrics after DATE HERE
-- `supermarket-ctl reconfigure` no longer warns that the bundled Chef Infra Client is end of life.
 - Many dead links throughout Supermarket have been fixed.
 
 ### Enhancements
