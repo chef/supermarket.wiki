@@ -23,6 +23,14 @@ The package size of Supermarket has been reduced by X% by removing excessive Rub
 
 The file digest in Chef Infra Server RPM packages has been updated from MD5 to SHA256 to prevent failures installing on some FIPS-enabled systems.
 
+### Ubuntu FIPS Support
+
+Our Ubuntu packages are now FIPS compliant for all your FedRAMP needs.
+
+### RHEL 8 Packages
+
+We improved our RHEL 8 packages with additional RHEL 8 optimizations and EL8 in the filename.
+
 ### Security
 
 #### Rails 6.1.4
