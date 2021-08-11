@@ -59,7 +59,11 @@ PostgreSQL has been updated from 9.3.18 to 9.3.25 to resolve a large number of b
 
 #### NodeJS Runtime Removal
 
-Supermarket has switched from a full installation of EOL NodeJS 0.10 to an embedded release bundled within Ruby. This resolves a large number of CVEs and reduces the package size of Supermarket.
+Supermarket has switched from a full installation of EOL NodeJS 0.10 to an embedded release bundled within Ruby. This resolves a large number of CVEs and reduces the overall attack surface.
+
+#### Python Runtime Removal
+
+With the removal of the full NodeJS runtime from Supermarket it is also no longer necessary to bundle Python 2.7 as part of Supermarket. This resolves multiple CVEs and reduces the overall attack surface.
 
 #### OpenSSL
 
