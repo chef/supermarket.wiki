@@ -51,6 +51,12 @@ Ruby has been updated from 2.6.6 to 2.7.4 to improve performance and resolve the
 
 PostgreSQL has been updated from 9.3.18 to 9.3.25 to resolve a large number of bugs as well as the following CVEs:
 
+- CVE-2018-10915
+- CVE-2018-1058
+- CVE-2018-1053
+- CVE-2017-15098
+- CVE-2017-12172
+
 #### NodeJS Runtime Removal
 
 Supermarket has switched from a full installation of EOL NodeJS 0.10 to an embedded release bundled within Ruby. This resolves a large number of CVEs and reduces the package size of Supermarket.
