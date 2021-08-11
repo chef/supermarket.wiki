@@ -65,14 +65,6 @@ PostgreSQL has been updated from 9.3.18 to 9.3.25 to resolve a large number of b
 - CVE-2017-15098
 - CVE-2017-12172
 
-#### NodeJS Runtime Removal
-
-Supermarket has switched from a full installation of EOL NodeJS 0.10 to an embedded release bundled within Ruby. This resolves a large number of CVEs and reduces the overall attack surface.
-
-#### Python Runtime Removal
-
-With the removal of the full NodeJS runtime from Supermarket it is also no longer necessary to bundle Python 2.7 as part of Supermarket. This resolves multiple CVEs and reduces the overall attack surface.
-
 #### Nginx 1.20.1
 
 Nginx has been updated from 1.18 to 1.20.1. This new release includes significant performance improvements, bugfixes and a fix for CVE-2021-23017.
@@ -87,4 +79,13 @@ Nokogiri has been updated from 1.11.1 to 1.12.3 to resolve the following CVEs:
 - CVE-2021-3518
 - CVE-2021-3537
 - CVE-2021-3541
+
+#### NodeJS Runtime Removal
+
+Supermarket has switched from a full installation of EOL NodeJS 0.10 to an embedded release bundled within Ruby. This resolves a large number of CVEs and reduces the overall attack surface.
+
+#### Python Runtime Removal
+
+With the removal of the full NodeJS runtime from Supermarket it is also no longer necessary to bundle Python 2.7 as part of Supermarket. This resolves multiple CVEs and reduces the overall attack surface.
+
 
