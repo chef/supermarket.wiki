@@ -1,11 +1,10 @@
-This page stores work in progress release notes for Supermarket
+This page stores work in-progress release notes for Supermarket
 
 ## Supermarket 3.5.0
 
 ### Bug Fixes
 
 - Updated the Octokit gem for interacting with GitHub to avoid deprecation e-mails from GitHub and failures running cookbook quality metrics after DATE HERE
-- `supermarket-ctl reconfigure` no longer warns that the bundled Chef Infra Client is end of life.
 - Many dead links throughout Supermarket have been fixed.
 
 ### Enhancements
@@ -15,9 +14,9 @@ This page stores work in progress release notes for Supermarket
 
 ### Packaging
 
-### Reduced Package Size
+### Ubuntu 16.04 Removal
 
-The package size of Supermarket has been reduced by X% by removing excessive Ruby and NodeJS dependencies and better cleaning up files within our packages.
+Supermarket packages are no longer produced for Ubuntu 16.04, which went EOL April 2021.
 
 ### RPM Package Digests
 
