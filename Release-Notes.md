@@ -6,6 +6,7 @@ This page stores work in-progress release notes for Supermarket
 
 - Updated the Octokit gem for interacting with GitHub to avoid deprecation e-mails from GitHub and failures running cookbook quality metrics after September 8th, 2021.
 - Many dead links throughout Supermarket have been fixed.
+- Links to the EOL `botbotirc` service have been removed.
 
 ### Enhancements
 
@@ -13,7 +14,6 @@ This page stores work in-progress release notes for Supermarket
 - Deprecated cookbooks will now show at the bottom of search results.
 - Links to EOL Chef Provisioning drivers have been removed from the Tools tab.
 - Error messages have been improved when some, but not all of the required S3 environmental variables are set.
-- Links to `botbotirc` have been removed as this service is no longer operational.
 - The preset list of platforms in search filters has been updated to include only common platforms.
 
 ### Packaging
