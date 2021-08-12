@@ -11,18 +11,34 @@ This page stores work in-progress release notes for Supermarket
 
 - Product names in Supermarket have been updated to match current product names.
 - Deprecated cookbooks will now show at the bottom of search results.
+- Links to EOL Chef Provisioning drivers have been removed from the Tools tab.
+- Error messages have been improved when some, but not all of the required S3 environmental variables are set.
+- Links to `botbotirc` have been removed as this service is no longer operational.
+- The preset list of platforms in search filters has been updated to include only common platforms.
 
 ### Packaging
 
-### Ubuntu 16.04 Removal
+#### Ubuntu 16.04 Removal
 
 Supermarket packages are no longer produced for Ubuntu 16.04, which went EOL April 2021.
 
-### RPM Package Digests
+#### RPM Package Digests
 
 The file digest in Chef Infra Server RPM packages has been updated from MD5 to SHA256 to prevent failures installing on some FIPS-enabled systems.
 
+#### Ubuntu FIPS Support
+
+Our Ubuntu packages are now FIPS compliant for all your FedRAMP needs.
+
+#### RHEL 8 Packages
+
+We improved our RHEL 8 packages with additional RHEL 8 optimizations and EL8 in the filename.
+
 ### Security
+
+#### Redirection Improvements
+
+Supermarket now includes improved validation within URL redirects to avoid potential spoofing.
 
 #### Rails 6.1.4
 
@@ -66,15 +82,13 @@ With the removal of the full NodeJS runtime from Supermarket it is also no longe
 
 #### Nginx 1.20.1
 
-Nginx has been updated from 1.18 to 1.20.1 to resolve a large number of bugs and resolve the following CVEs:
+Nginx has been updated from 1.18 to 1.20.1. This new release includes significant performance improvements, bugfixes, and a fix for CVE-2021-23017.
 
 #### Curl 7.77
 
 Curl has been updated from 7.75 to 7.77 to resolve the following CVEs:
 
-#### git 2.31.1
 
-Git has been updated from 2.29.2 to 2.31.1 to resolve the following CVEs:
 
 expat 2.1.0 -> 2.4.1
 ncurses 5.9 -> 6.2
