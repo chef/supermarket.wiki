@@ -97,7 +97,3 @@ Supermarket has switched from a full installation of EOL NodeJS 0.10.35 to an em
 
 With the removal of the full NodeJS runtime from Supermarket, it is also no longer necessary to bundle Python 2.7 as part of Supermarket. This resolves multiple CVEs and reduces the overall attack surface.
 
-
-expat 2.1.0 -> 2.4.1
-ncurses 5.9 -> 6.2
-
