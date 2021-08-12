@@ -72,22 +72,30 @@ PostgreSQL has been updated from 9.3.18 to 9.3.25 to resolve a large number of b
 - CVE-2017-15098
 - CVE-2017-12172
 
+#### Nginx 1.20.1
+
+Nginx has been updated from 1.18 to 1.20.1. This new release includes significant performance improvements, bug fixes, and a fix for CVE-2021-23017.
+
+#### Curl 7.77
+
+Curl has been updated from 7.75 to 7.77 to resolve the following CVEs:
+
+- CVE-2021-22897
+- CVE-2021-22898
+- CVE-2021-22901
+- CVE-2021-22922
+- CVE-2021-22923
+- CVE-2021-22924
+- CVE-2021-22925
+- CVE-2021-22926
+
 #### NodeJS Runtime Removal
 
 Supermarket has switched from a full installation of EOL NodeJS 0.10.35 to an embedded release bundled within Ruby. This resolves a large number of CVEs and reduces the overall attack surface.
 
 #### Python Runtime Removal
 
-With the removal of the full NodeJS runtime from Supermarket it is also no longer necessary to bundle Python 2.7 as part of Supermarket. This resolves multiple CVEs and reduces the overall attack surface.
-
-#### Nginx 1.20.1
-
-Nginx has been updated from 1.18 to 1.20.1. This new release includes significant performance improvements, bugfixes, and a fix for CVE-2021-23017.
-
-#### Curl 7.77
-
-Curl has been updated from 7.75 to 7.77 to resolve the following CVEs:
-
+With the removal of the full NodeJS runtime from Supermarket, it is also no longer necessary to bundle Python 2.7 as part of Supermarket. This resolves multiple CVEs and reduces the overall attack surface.
 
 
 expat 2.1.0 -> 2.4.1
