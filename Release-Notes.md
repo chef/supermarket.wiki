@@ -7,6 +7,7 @@ This page stores work in-progress release notes for Supermarket
 - Updated the Octokit gem for interacting with GitHub to avoid deprecation e-mails from GitHub and failures running cookbook quality metrics after September 8th, 2021.
 - Many dead links throughout Supermarket have been fixed.
 - Links to the EOL `botbotirc` service have been removed.
+- Users are now prompted to confirm when removing themselves as collaborators from cookbooks.
 
 ### Enhancements
 
