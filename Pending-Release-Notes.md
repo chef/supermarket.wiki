@@ -11,7 +11,7 @@
 - Adjusted the search algorithm so deprecated cookbooks are at the bottom of search results.
 - Removed links to EOL Chef Provisioning drivers from the Tools tab.
 - Improved error messages, but we still have more to do to set up messages for all required S3 environmental variables.
-- Updated the search filter for platforms to show only common platforms.
+- Curated the list of platforms in the search filter to show only common platforms.
 - Added a prompt that requires users to confirm the action before removing themselves as collaborators from cookbooks.
 
 ## Packaging
