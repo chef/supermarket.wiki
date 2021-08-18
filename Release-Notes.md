@@ -1,6 +1,6 @@
 This page stores work in-progress release notes for Supermarket
 
-## Supermarket 3.5.0
+## Supermarket 3.5.x
 
 ### Bug Fixes
 
@@ -35,6 +35,10 @@ Our Ubuntu packages are now FIPS compliant for all your FedRAMP needs.
 We improved our RHEL 8 packages with additional RHEL 8 optimizations and EL8 in the filename.
 
 ### Security
+
+#### Content Security Policy
+
+Supermarket now includes Content Security Policy HTTP response headers for improved security to reduce the change of cross-site scripting attacks.
 
 #### Redirection Improvements
 
@@ -72,9 +76,9 @@ PostgreSQL has been updated from 9.3.18 to 9.3.25 to resolve a large number of b
 - CVE-2017-15098
 - CVE-2017-12172
 
-#### Nginx 1.20.1
+#### Openresty 1.19.9.1
 
-Nginx has been updated from 1.18 to 1.20.1. This new release includes significant performance improvements, bug fixes, and a fix for CVE-2021-23017.
+Supermarket's Nginx 1.18 webserver has been replaced with OpenResty 1.19.9.1. OpenResty is an Nginx based web server offering additional modules and is used by the Chef Infra Server. This new release includes significant performance improvements, bug fixes, and a fix for CVE-2021-23017.
 
 #### Curl 7.77
 
