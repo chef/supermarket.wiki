@@ -1,16 +1,18 @@
 # abstract release requirements
 
  - software packages, all platforms
- - documentation: docs.opscode.com, readme
+ - documentation: docs.chef.io readme
  - communication: emails, blogposts, marketing
  - user feedback loops : bugs, questions, feedback
 
 # installation validation:
-  - RHEL 5,6
-  - Ubuntu 10.04, 12.04, 14.04
+
+  - RHEL
+  - Ubuntu
 
 # holistic  
-  1. ctl-test
+
+  1. supermarket-ctl testing
   2. service validation
   3. logging validation
   4. soak test for memory leaks
