@@ -94,6 +94,21 @@ Curl has been updated from 7.75 to 7.77 to resolve the following CVEs:
 - CVE-2021-22925
 - CVE-2021-22926
 
+#### Redis 6.2.5
+
+Redis has been updated from 3.0.7 to 6.2.5. This new release includes significant new capabilities and also resolves the following CVEs:
+
+- CVE-2021-32761
+- CVE-2021-3470
+- CVE-2020-14147
+- CVE-2019-10193
+- CVE-2019-10192
+- CVE-2018-12453
+- CVE-2018-12326
+- CVE-2018-11219
+- CVE-2018-11218
+- CVE-2016-10517
+
 #### NodeJS Runtime Removal
 
 Supermarket has switched from a full installation of EOL NodeJS 0.10.35 to an embedded release bundled within Ruby. This resolves a large number of CVEs and reduces the overall attack surface.
