@@ -77,7 +77,7 @@ PostgreSQL has been updated from 9.3.18 to 9.3.25 to resolve a large number of b
 - CVE-2017-15098
 - CVE-2017-12172
 
-#### Openresty 1.19.9.1
+#### OpenResty 1.19.9.1
 
 Supermarket's Nginx 1.18 webserver has been replaced with OpenResty 1.19.9.1. OpenResty is an Nginx based web server offering additional modules and is used by the Chef Infra Server. This new release includes significant performance improvements, bug fixes, and a fix for CVE-2021-23017.
 
