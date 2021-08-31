@@ -37,6 +37,10 @@ Our Ubuntu packages are now FIPS compliant for all your FedRAMP needs.
 
 We improved our RHEL 8 packages with additional RHEL 8 optimizations and EL8 in the filename.
 
+### SLES Packages
+
+Supermarket packages are now produced for SLES 12 and 15.
+
 ## Security
 
 ### Content Security Policy
