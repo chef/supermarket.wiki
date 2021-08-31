@@ -1,3 +1,8 @@
+## Breaking Changes
+
+- Removed links to EOL Chef Provisioning drivers from the Tools tab. If you have existing Chef Provisioning Tools uploaded to Supermarket they will no longer display.
+- CCLA and ICLA management through Supermarket has been removed and existing CLA-related PostgreSQL tables will be dropped as part of the `supermarket-ctl upgrade` command.
+
 ## Bug Fixes
 
 - Updated the Octokit gem for interacting with GitHub to avoid deprecation e-mails from GitHub and failures running cookbook quality metrics after September 8th, 2021.
@@ -9,7 +14,6 @@
 
 - Updated the product names in Supermarket to match current product names.
 - Adjusted the search algorithm so deprecated cookbooks are at the bottom of search results.
-- Removed links to EOL Chef Provisioning drivers from the Tools tab.
 - Improved error messages, but we still have more to do to set up messages for all required S3 environmental variables.
 - Curated the list of platforms in the search filter to show only common platforms.
 - Added a prompt that requires users to confirm the action before removing themselves as collaborators from cookbooks.
