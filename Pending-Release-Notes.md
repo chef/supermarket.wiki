@@ -93,7 +93,7 @@ Supermarket's Nginx 1.18 web server has been replaced with OpenResty 1.19.9.1. O
 
 ### Curl 7.78
 
-Curl has been updated from 7.75 to 7.77 to resolve the following CVEs:
+Curl has been updated from 7.75 to 7.78 to resolve the following CVEs:
 
 - CVE-2021-22897
 - CVE-2021-22898
