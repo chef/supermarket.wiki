@@ -47,6 +47,10 @@ Supermarket packages are now produced for SLES 12 and 15.
 
 Supermarket now includes Content Security Policy HTTP response headers for improved security to reduce the change of cross-site scripting attacks.
 
+### Server Header Removal
+
+Supermarket no longer sends the HTTP `Server` header in responses to prevent identification of the underlying web server.
+
 ### Redirection Improvements
 
 Supermarket now includes improved validation within URL redirects to avoid potential spoofing.
