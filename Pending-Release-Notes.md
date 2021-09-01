@@ -123,6 +123,10 @@ Redis has been updated from 3.0.7 to 6.2.5. This new release includes significan
 - CVE-2018-11218
 - CVE-2016-10517
 
+### OpenSSL 1.0.2za
+
+OpenSSL has been updated from 1.0.2y to 1.0.2za to resolve CVE-2021-3712.
+
 ### NodeJS Runtime Removal
 
 Supermarket has switched from a full installation of EOL NodeJS 0.10.35 to an embedded release bundled within Ruby. This resolves a large number of CVEs and reduces the overall attack surface.
