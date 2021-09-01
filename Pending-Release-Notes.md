@@ -104,6 +104,10 @@ Curl has been updated from 7.75 to 7.78 to resolve the following CVEs:
 - CVE-2021-22925
 - CVE-2021-22926
 
+### Omniauth 2.0.4
+
+The omniauth gem used by Supermarket has been updated from 1.9.1 to 2.0.4 to resolve CVE-2015-9284.
+
 ### Redis 6.2.5
 
 Redis has been updated from 3.0.7 to 6.2.5. This new release includes significant new capabilities and resolves the following CVEs:
