@@ -2,6 +2,7 @@
 
 - Removed links to EOL Chef Provisioning drivers from the Tools tab. If you have existing Chef Provisioning Tools uploaded to Supermarket they will no longer display.
 - CCLA and ICLA management through Supermarket has been removed and existing CLA-related PostgreSQL tables will be dropped as part of the `supermarket-ctl upgrade` command.
+- The Cookbook quality metric `Publish Metric` has been removed. Cookbooks will no longer receive a baseline quality score just for being published.
 
 ## Bug Fixes
 
