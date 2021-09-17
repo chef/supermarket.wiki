@@ -44,6 +44,10 @@ Supermarket packages are now produced for SLES 12 and 15.
 
 ## Security
 
+### TLS 1.2 Only By Default
+
+The `node['supermarket']['ssl']['protocols']` configuration attribute has been updated to enable TLS 1.2 by default instead of the previous 1.0, 1,1, and 1.2. This provides a more secure setup out of the box, but may cause failures on some very old operating systems or ChefDK releases.
+
 ### Content Security Policy
 
 Supermarket now includes Content Security Policy HTTP response headers for improved security to reduce the change of cross-site scripting attacks.
