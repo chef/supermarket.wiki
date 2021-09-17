@@ -92,9 +92,9 @@ PostgreSQL has been updated from 9.3.18 to 9.3.25 to resolve a large number of b
 
 Supermarket's Nginx 1.18 web server has been replaced with OpenResty 1.19.9.1. OpenResty is an Nginx-based web server offering additional modules and is used by the Chef Infra Server. This new release includes significant performance improvements, bug fixes, and a fix for CVE-2021-23017.
 
-### Curl 7.78
+### Curl 7.79
 
-Curl has been updated from 7.75 to 7.78 to resolve the following CVEs:
+Curl has been updated from 7.75 to 7.79 to resolve the following CVEs:
 
 - CVE-2021-22897
 - CVE-2021-22898
@@ -104,6 +104,9 @@ Curl has been updated from 7.75 to 7.78 to resolve the following CVEs:
 - CVE-2021-22924
 - CVE-2021-22925
 - CVE-2021-22926
+- CVE-2021-22945
+- CVE-2021-22946
+- CVE-2021-22947
 
 ### Omniauth 2.0.4
 
