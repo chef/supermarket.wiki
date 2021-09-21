@@ -19,6 +19,7 @@
 - Curated the list of platforms in the search filter to show only common platforms.
 - Added a prompt that requires users to confirm the action before removing themselves as collaborators from cookbooks.
 - Removed references to EOL ChefDK and Chef Provisioning products.
+- Automated release notification e-mails from Supermarket now set headers to avoid Out of Office replies, which would be sent to cookbook authors.
 
 ## Packaging
 
