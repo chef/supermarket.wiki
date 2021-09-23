@@ -10,6 +10,7 @@
 - Fixed the dead links throughout Supermarket.
 - Removed links to the long-EOL'd `botbotirc` service.
 - Fixed incorrect user profile rendering with large numbers of cookbooks.
+- Fix search rendering on mobile browsers.
 
 ## Enhancements
 
