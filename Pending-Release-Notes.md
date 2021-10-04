@@ -16,3 +16,7 @@ The cacerts bundle has been updated to the 2021-09-30 release which removes olde
 * ANF Secure Server Root CA
 * Certum EC-384 CA
 * Certum Trusted Root CA
+
+### nokogiri
+
+The nokogiri gem has been updated to 1.12.5 to resolve CVE-2021-41098.
