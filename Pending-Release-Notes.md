@@ -4,11 +4,16 @@
 
 ## Enhancements
 
-- Supermarket packages are now up to 15% smaller, with similar space savings for the installation.
 - User profiles now display a Slack icon next to their Slack username.
 - Adopting or updating the maintainers for a cookbook now triggers a reevaluation of the quality score.
 - Minor branding updates have been made.
 - Embedded Chef Infra Client for `supermarket-ctl reconfigure` has been upgraded from 16.13 to 17.6.
+
+## Packaging
+
+### Smaller Size
+
+Supermarket packages are now up to 15% smaller, with similar space savings for the Supermarket installation as well.
 
 ## Security
 
