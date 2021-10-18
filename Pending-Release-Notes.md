@@ -40,4 +40,4 @@ The nokogiri gem has been updated to 1.12.5 to resolve CVE-2021-41098.
 
 ### puma
 
-The puma gem has been updated from 5.5.0 to 5.5.1 to resolve CVE-2021-41136.
+The puma gem has been updated from 5.5.0 to 5.5.2 to resolve CVE-2021-41136.
