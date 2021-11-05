@@ -1,7 +1,7 @@
 
 ## Bug Fixes
 
-
+- Fixed the `/search` API endpoint to properly return the `total` number of cookbooks when the result has been paginated.
 
 ## Enhancements
 
