@@ -3,6 +3,10 @@
 
 ## Enhancements
 
+### GitHub Enterprise Support
+
+### Maintenance Message Banner Support
+
 ## Packaging
 
 ## Security
