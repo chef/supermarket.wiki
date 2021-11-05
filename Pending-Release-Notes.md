@@ -1,11 +1,17 @@
 
 ## Bug Fixes
 
+
+
 ## Enhancements
 
 ### GitHub Enterprise Support
 
 ### Maintenance Message Banner Support
+
+### Improved Policyfiles Visibility in Cookbooks
+
+Supermarket cookbook pages now display instructions for using cookbooks with Policyfiles by default instead of Berkshelf. We believe all users should migrate to managing cookbooks and dependencies with Policyfiles, and making this behavior the default makes that more apparent.
 
 ## Packaging
 
