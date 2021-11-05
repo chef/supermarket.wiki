@@ -14,3 +14,7 @@
 ### Sidekiq
 
 The Sidekiq job queueing engine used to run cookbook quality evaluation jobs has been updated from 4.2.10 to 6.2.2 in order to resolve CVE-2021-30151
+
+### ca-certs 10-26-2021
+
+The bundled ca-certs file has been updated to the 10-26-2021 release which includes 3 new CA certs.
