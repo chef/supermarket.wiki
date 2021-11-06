@@ -24,3 +24,7 @@ The Sidekiq job queueing engine used to run cookbook quality evaluation jobs has
 ### ca-certs 10-26-2021
 
 The bundled ca-certs file has been updated to the 10-26-2021 release which includes 3 new CA certs.
+
+### Supermarket User
+
+The `supermarket` user account that runs Supermarket is now created as a system account without a working shell for added security.
