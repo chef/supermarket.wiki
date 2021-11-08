@@ -17,7 +17,7 @@ Supermarket cookbook pages now display instructions for using cookbooks with Pol
 
 ## Security
 
-### Sidekiq
+### Sidekiq 6.3.1
 
 The Sidekiq job queueing engine used to run cookbook quality evaluation jobs has been updated from 4.2.10 to 6.3.1 in order to resolve CVE-2021-30151
 
