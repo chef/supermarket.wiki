@@ -7,13 +7,16 @@
 
 ### GitHub Enterprise Support
 
+Supermarket can now be setup to use a corporate GitHub Enterprise installation in user profiles and when performing cookbook quality metrics scans instead of github.com. To enable this you can set new Supermarket attributes for the GitHub URL and authentication options:
+
+* `default['supermarket']['github_enterprise_url']`
+* `default['supermarket']['github_client_option_authorize_url']`
+* `default['supermarket']['github_client_option_site']`
+* `default['supermarket']['github_client_option_access_token_url']`
+
 ### Maintenance Message Banner Support
 
-### Improved Policyfiles Visibility in Cookbooks
-
-Supermarket cookbook pages now display instructions for using cookbooks with Policyfiles by default instead of Berkshelf. We believe all users should migrate to managing cookbooks and dependencies with Policyfiles, and making this behavior the default makes that more apparent.
-
-## Packaging
+Supermarket now supports setting a text string that will be displayed on login for all users. This is a great way to announce regulatory security requirements or communicate planned maintenance windows. The content of the text can be set with the `default['supermarket']['announcement_text']` attribute.
 
 ## Security
 
