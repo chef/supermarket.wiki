@@ -7,12 +7,7 @@
 
 ### GitHub Enterprise Support
 
-Supermarket can now be setup to use a corporate GitHub Enterprise installation in user profiles and when performing cookbook quality metrics scans instead of github.com. To enable this you can set new Supermarket attributes for the GitHub URL and authentication options:
-
-* `default['supermarket']['github_enterprise_url']`
-* `default['supermarket']['github_client_option_authorize_url']`
-* `default['supermarket']['github_client_option_site']`
-* `default['supermarket']['github_client_option_access_token_url']`
+Supermarket can now be setup to use a corporate GitHub Enterprise installation in user profiles and when performing cookbook quality metrics scans instead of github.com. See [Supermarket Configuration Docs](https://docs.chef.io/config_rb_supermarket/) for more information on using this new functionality.
 
 ### Maintenance Message Banner Support
 
