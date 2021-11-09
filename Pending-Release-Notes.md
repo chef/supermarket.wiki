@@ -22,7 +22,7 @@ Supermarket now supports setting a text string that will be displayed on login f
 
 ### Sidekiq 6.3.1
 
-The Sidekiq job queueing engine used to run cookbook quality evaluation jobs has been updated from 4.2.10 to 6.3.1 in order to resolve CVE-2021-30151
+The Sidekiq job queueing engine used to run cookbook quality evaluation jobs has been updated from 4.2.10 to 6.3.1 in order to resolve CVE-2021-30151.
 
 ### Redis 6.2.6
 
