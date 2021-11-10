@@ -7,21 +7,21 @@
 
 ### GitHub Enterprise Support
 
-Supermarket can now be setup to use a corporate GitHub Enterprise installation in user profiles and when performing cookbook quality metrics scans instead of github.com. See [Supermarket Configuration Docs](https://docs.chef.io/config_rb_supermarket/) for more information on using this new functionality.
+Supermarket can now be set up to use a corporate GitHub Enterprise installation in user profiles and when performing cookbook quality metrics scans instead of github.com. See the [Supermarket configuration documentation](https://docs.chef.io/config_rb_supermarket/) for more information on using this new functionality.
 
 ### Maintenance Message Banner Support
 
-Supermarket now supports setting a text string that will be displayed on login for all users. This is a great way to announce regulatory security requirements or communicate planned maintenance windows. The content of the text can be set with the `default['supermarket']['announcement_text']` attribute.
+Supermarket now supports setting a text string that will be displayed on login for all users. This is a great way to announce regulatory security requirements or to communicate planned maintenance windows. The content of the text can be set with the `default['supermarket']['announcement_text']` attribute.
 
 ## Security
 
 ### Sidekiq 6.3.1
 
-The Sidekiq job queueing engine used to run cookbook quality evaluation jobs has been updated from 4.2.10 to 6.3.1 in order to resolve CVE-2021-30151.
+The Sidekiq job queuing engine used to run cookbook quality evaluation jobs has been updated from 4.2.10 to 6.3.1 in order to resolve CVE-2021-30151.
 
 ### Redis 6.2.6
 
-The Redis database used for queueing quality metrics jobs has been updated from 6.2.5 to 6.2.6 to resolve the following CVEs:
+The Redis database used for queuing quality metrics jobs has been updated from 6.2.5 to 6.2.6 to resolve the following CVEs:
 
 - CVE-2021-41099
 - CVE-2021-32762
@@ -32,9 +32,9 @@ The Redis database used for queueing quality metrics jobs has been updated from 
 - CVE-2021-32627
 - CVE-2021-32626
 
-### ca-certs 10-26-2021
+### CA Certificates 10-26-2021
 
-The bundled ca-certs file has been updated to the 10-26-2021 release which includes 3 new CA certs.
+The bundled CA Certificates file has been updated to the 10-26-2021 release, which includes 3 new CA certs.
 
 ### Supermarket User
 
