@@ -17,6 +17,10 @@ Supermarket now supports setting a text string that will be displayed on login f
 
 Supermarket cookbook pages now include links to the `spdx.dev` site describing the terms of each software license, so you can more easily evaluate cookbook licenses with your organizational requirements.
 
+### Cookbook Deprecation Reasons
+
+Users can now set the reason a cookbook is deprecated instead of setting a replacement cookbook when setting a cookbook to deprecated.
+
 ## Security
 
 ### Sidekiq 6.3.1
