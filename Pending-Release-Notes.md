@@ -13,6 +13,10 @@ Supermarket can now be set up to use a corporate GitHub Enterprise installation 
 
 Supermarket now supports setting a text string that will be displayed on login for all users. This is a great way to announce regulatory security requirements or to communicate planned maintenance windows. The content of the text can be set with the `default['supermarket']['announcement_text']` attribute.
 
+### SPDX Licenses
+
+Supermarket cookbook pages now include links to the `spdx.dev` site describing the terms of each software license, so you can more easily evaluate cookbook licenses with your organizational requirements.
+
 ## Security
 
 ### Sidekiq 6.3.1
@@ -39,3 +43,7 @@ The bundled CA Certificates file has been updated to the 10-26-2021 release, whi
 ### Supermarket User
 
 The `supermarket` user account that runs Supermarket is now created as a system account without a working shell for added security.
+
+### Improved HTTP Headers
+
+The `Permissions-Policy` HTTP header is now set to disable the user's webcam and payment systems when browsing Supermarket.
