@@ -51,3 +51,7 @@ The `supermarket` user account that runs Supermarket is now created as a system 
 ### Improved HTTP Headers
 
 The `Permissions-Policy` HTTP header is now set to disable the user's webcam and payment systems when browsing Supermarket.
+
+## Packaging
+
+Supermarket no longer ships with New Relic integration for adminstrators.
