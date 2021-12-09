@@ -23,6 +23,14 @@ Users can now set the reason a cookbook is deprecated instead of setting a repla
 
 ## Security
 
+### Ruby 3.0.3
+
+Ruby has been updated from 3.0.2 to 3.0.3 to resolve the following CVEs:
+
+* CVE-2021-41817
+* CVE-2021-41816
+* CVE-2021-41819
+
 ### Sidekiq 6.3.1
 
 The Sidekiq job queuing engine used to run cookbook quality evaluation jobs has been updated from 4.2.10 to 6.3.1 in order to resolve CVE-2021-30151.
