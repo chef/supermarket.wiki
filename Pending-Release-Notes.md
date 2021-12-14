@@ -23,13 +23,13 @@ Users can now set the reason a cookbook is deprecated instead of setting a repla
 
 ## Security
 
-### Ruby 2.7.6
+### Ruby 2.7.5
 
 Ruby has been updated from 2.7.4 to 2.7.5 to resolve the following CVEs:
 
-* CVE-2021-41817
-* CVE-2021-41816
-* CVE-2021-41819
+- CVE-2021-41817
+- CVE-2021-41816
+- CVE-2021-41819
 
 ### Sidekiq 6.3.1
 
