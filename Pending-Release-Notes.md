@@ -48,6 +48,10 @@ The Redis database used for queuing quality metrics jobs has been updated from 6
 - CVE-2021-32627
 - CVE-2021-32626
 
+### actionpack 6.1.4.4
+
+The actionpack gem used by Supermarket's Ruby on Rails engine has been updated to 6.1.4.4 to resolve CVE-2021-44528.
+
 ### CA Certificates 10-26-2021
 
 The bundled CA Certificates file has been updated to the 10-26-2021 release, which includes 3 new CA certs.
