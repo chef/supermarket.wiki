@@ -66,4 +66,10 @@ The `Permissions-Policy` HTTP header is now set to disable the user's webcam and
 
 ## Packaging
 
-Supermarket no longer ships with New Relic integration for adminstrators.
+### New Relic Removal
+
+Supermarket no longer ships with New Relic integration for administrators.
+
+### RHEL 8 Build ID
+
+Chef Infra Server packages no longer install a build ID file that would prevent installing other Chef packages such as Infra Client.
