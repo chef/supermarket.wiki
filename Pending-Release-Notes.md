@@ -2,17 +2,17 @@
 ## Bug Fixes
 
 - Fixed the `/search` API endpoint to properly return the `total` number of cookbooks when the result has been paginated.
-- Resolved failures processing cookbook quality metrics.
+- Resolved failures when processing cookbook quality metrics.
 
 ## Enhancements
 
 ### GitHub Enterprise Support
 
-Supermarket can now be set up to use a corporate GitHub Enterprise installation in user profiles and when performing cookbook quality metrics scans instead of github.com. See the [Supermarket configuration documentation](https://docs.chef.io/config_rb_supermarket/) for more information on using this new functionality.
+You can now set up Supermarket to use a corporate GitHub Enterprise installation in user profiles and to perform cookbook quality metrics scans instead of github.com. See the [Supermarket configuration documentation](https://docs.chef.io/config_rb_supermarket/) for more information on using this new functionality.
 
 ### Maintenance Message Banner Support
 
-Supermarket now supports setting a text string that will be displayed on login for all users. This is a great way to announce regulatory security requirements or to communicate planned maintenance windows. The content of the text can be set with the `default['supermarket']['announcement_text']` attribute.
+You can now set a test string in Supermarket that will be displayed on login for all users. This is a great way to announce regulatory security requirements or to communicate planned maintenance windows. The content of the text can be set with the `default['supermarket']['announcement_text']` attribute.
 
 ### SPDX Licenses
 
@@ -26,7 +26,7 @@ Users can now set the reason a cookbook is deprecated instead of setting a repla
 
 ### Ruby 2.7.5
 
-Ruby has been updated from 2.7.4 to 2.7.5 to resolve the following CVEs:
+Updated Ruby from 2.7.4 to 2.7.5 to resolve the following CVEs:
 
 - CVE-2021-41817
 - CVE-2021-41816
@@ -34,11 +34,11 @@ Ruby has been updated from 2.7.4 to 2.7.5 to resolve the following CVEs:
 
 ### Sidekiq 6.3.1
 
-The Sidekiq job queuing engine used to run cookbook quality evaluation jobs has been updated from 4.2.10 to 6.3.1 in order to resolve CVE-2021-30151.
+Updated the Sidekiq job queuing engine used to run cookbook quality evaluation jobs from 4.2.10 to 6.3.1 to resolve CVE-2021-30151.
 
 ### Redis 6.2.6
 
-The Redis database used for queuing quality metrics jobs has been updated from 6.2.5 to 6.2.6 to resolve the following CVEs:
+Updated the Redis database used for queuing quality metrics jobs from 6.2.5 to 6.2.6 to resolve the following CVEs:
 
 - CVE-2021-41099
 - CVE-2021-32762
@@ -51,11 +51,11 @@ The Redis database used for queuing quality metrics jobs has been updated from 6
 
 ### actionpack 6.1.4.4
 
-The `actionpack` gem used by Supermarket's Ruby on Rails engine has been updated to 6.1.4.4 to resolve CVE-2021-44528.
+Updated the `actionpack` gem used by Supermarket's Ruby on Rails engine to 6.1.4.4 to resolve CVE-2021-44528.
 
 ### CA Certificates 10-26-2021
 
-The bundled CA Certificates file has been updated to the 10-26-2021 release, which includes 3 new CA certs.
+Updated the bundled CA Certificates file to the 10-26-2021 release, which includes three new CA certs.
 
 ### Supermarket User
 
@@ -63,7 +63,7 @@ The `supermarket` user account that runs Supermarket is now created as a system 
 
 ### Improved HTTP Headers
 
-The `Permissions-Policy` HTTP header is now set to disable the user's webcam and payment systems when browsing Supermarket.
+Set the `Permissions-Policy` HTTP header to disable a user's webcam and payment systems when browsing Supermarket.
 
 ## Packaging
 
