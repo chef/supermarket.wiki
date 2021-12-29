@@ -16,7 +16,7 @@ Supermarket now supports setting a text string that will be displayed on login f
 
 ### SPDX Licenses
 
-Supermarket cookbook pages now include links to the `spdx.dev` site describing the terms of each software license, so you can more easily evaluate cookbook licenses with your organizational requirements.
+Supermarket cookbook pages now include links to the `spdx.dev` site describing the terms of each software license, so you can more easily evaluate cookbook licenses with your organizational requirements. See the [supermarket-ctl documentation](https://docs.chef.io/supermarket/ctl_supermarket/) for more information on new commands to process SPDX data for existing cookbooks.
 
 ### Cookbook Deprecation Reasons
 
@@ -51,7 +51,7 @@ The Redis database used for queuing quality metrics jobs has been updated from 6
 
 ### actionpack 6.1.4.4
 
-The actionpack gem used by Supermarket's Ruby on Rails engine has been updated to 6.1.4.4 to resolve CVE-2021-44528.
+The `actionpack` gem used by Supermarket's Ruby on Rails engine has been updated to 6.1.4.4 to resolve CVE-2021-44528.
 
 ### CA Certificates 10-26-2021
 
