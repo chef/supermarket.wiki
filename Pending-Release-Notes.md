@@ -1,7 +1,7 @@
 
 ## Bug Fixes
 
-Icons in the UI now display correctly.
+Fixed icons in the UI not displaying correctly.
 
 ## Enhancements
 
