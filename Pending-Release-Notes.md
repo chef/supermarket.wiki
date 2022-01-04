@@ -1,10 +1,9 @@
 
 ## Bug Fixes
 
-Fixed icons in the UI not displaying correctly.
-
 ## Enhancements
 
-### Improved Search Results
+## Packaging
 
-Deprecated cookbooks are now filtered from search results by default. To include deprecated cookbooks in search you can enable deprecated cookbooks in the advanced search options. 
+## Security
+
