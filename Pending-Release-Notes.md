@@ -16,4 +16,4 @@ Users can now set the permissions of the Supermarket log directory with a new `d
 
 ### Versioned Universe API Endpoint
 
-https://github.com/chef/supermarket/pull/2391/files
+The `universe` API endpoint is now available under the v1 API endpoint. There are not currently plans to introduce breaking changes to the existing `universe` API endpoint, but we highly recommend using the new versioned API endpoint for future compatibility.
