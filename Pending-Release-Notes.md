@@ -1,6 +1,19 @@
-
 ## Bug Fixes
 
 - Updated links to the Chef Blog to use the latest URL.
 - Updated links to the Chef Documentation to use the latest URL.
 - Removed unused attributes for New Relic monitoring.
+
+## Enhancements
+
+### Cookstyle Cookbook Quality Metrics
+
+The Cookbook Quality Metrics evaluation in Supermarket now uses our Cookstyle engine to evaluate cookbook quality. This greatly improves the breadth of evaluation we provide with ~250 Cookstyle cops being used for each cookbook. This also aligns the quality metrics with the same tools used in local development and CI processes. Stay tuned for exciting new improvements to the Cookbook Quality Metrics using these new capabilities.
+
+### Log Directory Permissions
+
+Users can now set the permissions of the Supermarket log directory with a new `default['supermarket']['log_mode']` configuration option. This configuration option defaults to the previous directory default of `0700`.
+
+### Versioned Universe API Endpoint
+
+https://github.com/chef/supermarket/pull/2391/files
