@@ -6,6 +6,10 @@
 
 ## Enhancements
 
+### PostgreSQL 13.4
+
+The embedded PostgreSQL 9.3 installation used by Supermarket to store cookbook information has been upgraded to 13.4. This new release of PostgreSQL improves performance, includes new functionality that will be utilized in future Supermarket releases, and resolves multiple security vulnerabilities.
+
 ### Cookstyle Cookbook Quality Metrics
 
 The Cookbook Quality Metrics evaluation in Supermarket now uses our Cookstyle engine to evaluate cookbook quality. This greatly improves the breadth of evaluation we provide with ~250 Cookstyle cops being used for each cookbook. This also aligns the quality metrics with the same tools used in local development and CI processes. Stay tuned for exciting new improvements to the Cookbook Quality Metrics using these new capabilities.
@@ -16,4 +20,4 @@ Users can now set the permissions of the Supermarket log directory with a new `d
 
 ### Versioned Universe API Endpoint
 
-The `universe` API endpoint is now available under the v1 API endpoint. There are not currently plans to introduce breaking changes to the existing `universe` API endpoint, but we highly recommend using the new versioned API endpoint for future compatibility.
+The `universe` API endpoint is now available under the v1 API endpoint. There are no current plans to introduce breaking changes to the existing `universe` API endpoint, but we highly recommend using the new versioned API endpoint for future compatibility.
