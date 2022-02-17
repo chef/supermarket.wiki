@@ -1,3 +1,13 @@
+## Upgrade Requiremements
+
+### Database Upgrade
+
+Supermarket 5 includes a large upgrade of the underlying PostgreSQL database. An automated upgrade will need to be run post package install. See https://docs.chef.io/supermarket/supermarket_upgrade/ for details.
+
+### Allowed Host Attribute
+
+In order to prevent potential host header attacks, users will need to specify the FQDN of the Supermarket with the node['supermarket']['allowed_host'] attribute. For example, the public supermarket at `https://supermarket.chef.io` would set this value to `supermarket.chef.io`.
+
 ## Bug Fixes
 
 - Updated links to the Chef Blog to use the latest URL.
@@ -8,7 +18,7 @@
 
 ### PostgreSQL 13.4
 
-The embedded PostgreSQL 9.3 installation used by Supermarket to store cookbook information has been upgraded to 13.4. This new release of PostgreSQL improves performance, includes new functionality that will be utilized in future Supermarket releases, and resolves multiple security vulnerabilities.
+The embedded PostgreSQL 9.3 installation used by Supermarket to store cookbook information has been upgraded to 13.4. This new release of PostgreSQL improves performance, includes new functionality that will be utilized in future Supermarket releases, and resolves multiple security vulnerabilities. See https://docs.chef.io/supermarket/supermarket_upgrade/ for more information on completing this upgrade.
 
 ### Cookstyle Cookbook Quality Metrics
 
