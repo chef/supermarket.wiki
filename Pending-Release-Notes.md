@@ -6,7 +6,7 @@ Supermarket 5 includes a large upgrade of the underlying PostgreSQL database. An
 
 ### Allowed Host Attribute
 
-In order to prevent potential host header attacks, users will need to specify the FQDN of the Supermarket with the node['supermarket']['allowed_host'] attribute. For example, the public supermarket at `https://supermarket.chef.io` would set this value to `supermarket.chef.io`.
+In order to prevent potential host header attacks, users will need to specify the FQDN of the Supermarket with the `node['supermarket']['allowed_host']` attribute. For example, the public supermarket at `https://supermarket.chef.io` would set this value to `supermarket.chef.io`.
 
 ## Bug Fixes
 
