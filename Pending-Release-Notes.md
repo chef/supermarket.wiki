@@ -41,3 +41,11 @@ Puma upgraded from 5.6.1 to 5.6.2 to resolve CVE-2022-23633
 ### HTTP Headers
 
 Supermarket now includes a more secure `Permissions-Policy` HTTP header by default.
+
+### Sidekiq 6.4.1
+
+The Sidekiq job processing system used by Supermarket has been updated to 6.4.1 to resolve CVE-2021-30151.
+
+### Ruby on Rails 6.1.4.6
+
+The Ruby on Rails framework used by Supermarket has been updated to 6.1.4.6 to resolve CVE-2021-22904.
