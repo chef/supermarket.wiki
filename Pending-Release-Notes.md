@@ -34,13 +34,13 @@ The `universe` API endpoint is now available under the v1 API endpoint. There ar
 
 ## Security
 
-### Puma 5.6.2
-
-Puma upgraded from 5.6.1 to 5.6.2 to resolve CVE-2022-23633
-
 ### HTTP Headers
 
 Supermarket now includes a more secure `Permissions-Policy` HTTP header by default.
+
+### Puma 5.6.2
+
+Puma upgraded from 5.6.1 to 5.6.2 to resolve CVE-2022-23633
 
 ### Sidekiq 6.4.1
 
