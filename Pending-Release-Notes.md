@@ -48,4 +48,4 @@ The Sidekiq job processing system used by Supermarket has been updated to 6.4.1 
 
 ### Ruby on Rails 6.1.4.6
 
-The Ruby on Rails framework used by Supermarket has been updated to 6.1.4.6 to resolve CVE-2021-22904.
+The Ruby on Rails framework used by Supermarket has been updated from 6.1.4.4 to 6.1.4.6 to resolve CVE-2021-22904.
