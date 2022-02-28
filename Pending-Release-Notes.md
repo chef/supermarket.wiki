@@ -44,7 +44,7 @@ Puma upgraded from 5.6.1 to 5.6.2 to resolve CVE-2022-23633
 
 ### Sidekiq 6.4.1
 
-The Sidekiq job processing system used by Supermarket has been updated to 6.4.1 to resolve CVE-2021-30151.
+The Sidekiq job processing system used by Supermarket has been updated from 6.3.1 to 6.4.1 to resolve CVE-2021-30151.
 
 ### Ruby on Rails 6.1.4.6
 
