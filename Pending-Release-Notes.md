@@ -1,5 +1,5 @@
 
-## Chef Supermarket 5.x
+## Chef Supermarket 5.1.30
 ## Packaging
 Supermarket's omnibus package now includes `runit`. This will be helping our users in running on Ruby 3.x installations [#2735](https://github.com/chef/supermarket/pull/2735) [@saghoshprogress](https://github.com/saghoshprogress)
 
@@ -12,5 +12,6 @@ Supermarket's omnibus package now includes `runit`. This will be helping our use
   5. `aws-sdk-s3` from 1.113.2 to 1.114.0 [#2717](https://github.com/chef/supermarket/pull/2717)
   6. `sidekiq` from 6.4.1 to 6.4.2. [#2697](https://github.com/chef/supermarket/pull/2697)
   7. `omniauth` from 2.0.4 to 2.1.0. [#2693](https://github.com/chef/supermarket/pull/2693)
+  8. `rspec-rails` from 5.1.1 to 5.1.2 [#2702](https://github.com/chef/supermarket/pull/2702)
 
 
