@@ -4,7 +4,7 @@
 - ROR Upgrade - Ruby 3 / Rails 7 [#2602](https://github.com/chef/supermarket/pull/2602) ([RajeshPaul38](https://github.com/RajeshPaul38))
 
 ## Enhancements
-- Allow multiple hostname [#2733](https://github.com/chef/supermarket/pull/2733) ([pratixha](https://github.com/pratixha))
+- Add provision to allow multiple hostname to the list of allowed hosts[#2733](https://github.com/chef/supermarket/pull/2733) ([pratixha](https://github.com/pratixha))
 - Make cookstyle a runtime dep for Fieri [#2585](https://github.com/chef/supermarket/pull/2585) ([tas50](https://github.com/tas50))
 - Bump pg from 1.3.5 to 1.4.0 in /src/supermarket #2800 (dependabot[bot])
 
