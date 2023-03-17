@@ -1,6 +1,6 @@
 
 ## Enhancements
-add almalinux and rocky Linux logos https://github.com/chef/supermarket/pull/3071
+Add almalinux and rocky Linux logos https://github.com/chef/supermarket/pull/3071
 ## Security
 Removed insecure links https://github.com/chef/supermarket/pull/3078
 
