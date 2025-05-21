@@ -1,11 +1,7 @@
-
-## Bug Fixes
-
-## Enhancements
-
-## Packaging
-
 ## Security
-- Postgres version upgrade from 13.4 to 13.18
-- Fixes for some high impact CVEs
+
+- Upgraded PostgreSQL from 13.4 to 13.18.
+- Made security fixes to fix the following CVEs:
+
+  - [CVE-2024-0985](https://nvd.nist.gov/vuln/detail/CVE-2024-0985)
 
