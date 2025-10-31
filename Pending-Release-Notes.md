@@ -1,30 +1,236 @@
-Patch release: dependency and security updates (PostgreSQL, Rails, Rack, Nokogiri) plus internal dependency alignment; no functional application feature changes.
+# Pending Release Notes
+
+Minor release: dependency and security updates (PostgreSQL, Rails, Rack, Nokogiri, OpenSSL, OpenResty) plus internal dependency alignment; no functional application feature changes.
 
 ## Bug Fixes
+
 - None in application code; fixes come via upstream dependency patches (see Security).
 
 ## Enhancements
+
 - Rails upgraded to 7.1.5.2 enabling newer framework capabilities and consistent versioning across main app and Fieri.
 
 ## Packaging
+
 - Fieri engine Rails version aligned (7.1.5.2) to remove version skew.
-- Updated constraints for Rails, Rack, Nokogiri, PostgreSQL to ensure reproducible secure builds.
+- Updated constraints for Rails, Rack, Nokogiri, PostgreSQL, OpenSSL to ensure reproducible secure builds.
+- Update omnibus postgresql definition 13.18 → 13.22
+- Major OpenSSL upgrade from 1.0.2zi → 3.2.4 with FIPS plugin 3.1.2 for FIPS compliance
+- Upgrade OpenResty from 1.21 → 1.27.1.2 (includes nginx 1.21.4 → 1.27.1) with performance and security improvements
+- Upgrade Rails framework from 7.0 to 7.1 with comprehensive dependency updates
+- Update Ruby gems including Sprockets (4.0.3 → 4.2.2), Faraday (2.3.0 → 2.13.4), and testing frameworks
 
 ## Security
-- PostgreSQL 13.18 → 13.21  
-  - CVE-2025-1094  
+
+- PostgreSQL 13.18 → 13.22
+  - CVE-2025-1094
   - CVE-2025-4207
-- Rails 7.0.8 → 7.1.5.2  
-  - CVE-2025-55193  
+  - CVE-2025-8713
+  - CVE-2025-8714
+  - CVE-2025-8715
+- Rails 7.0.8.7 → 7.1.5.2
+  - CVE-2025-55193
   - CVE-2025-24293
-- Rack 2.2.8.1 → 2.2.14  
-  - CVE-2025-46727  
-  - CVE-2025-27610  
-  - CVE-2025-27111  
-  - CVE-2025-25184
-- Nokogiri pinned to ~> 1.18.9  
-  - CVE-2025-6021  
-  - CVE-2025-6170  
-  - CVE-2025-49794  
-  - CVE-2025-49795  
+- Nokogiri 1.18.8 → 1.18.9
+  - CVE-2025-6021
+  - CVE-2025-6170
+  - CVE-2025-49794
+  - CVE-2025-49795
   - CVE-2025-49796
+- OpenSSL 1.0.2zi → 3.2.4
+  - CVE-2025-9230
+  - CVE-2025-9231
+  - CVE-2025-9232
+  - CVE-2024-12797
+  - CVE-2024-13176
+  - CVE-2024-9143
+  - CVE-2024-6119
+  - CVE-2024-5535
+  - CVE-2024-4741
+  - CVE-2024-4603
+  - CVE-2024-2511
+  - CVE-2024-0727
+  - CVE-2023-6237
+  - CVE-2023-6129
+  - CVE-2023-5678
+  - CVE-2023-5363
+  - CVE-2023-4807
+  - CVE-2023-3817
+  - CVE-2023-3446
+  - CVE-2023-2975
+  - CVE-2023-2650
+  - CVE-2023-0465
+  - CVE-2023-0464
+  - CVE-2023-0466
+  - CVE-2023-0286
+  - CVE-2023-0215
+  - CVE-2023-0216
+  - CVE-2023-0217
+  - CVE-2023-0401
+  - CVE-2022-4203
+  - CVE-2022-4304
+  - CVE-2022-2274
+  - CVE-2022-2097
+  - CVE-2022-2068
+  - CVE-2022-1343
+  - CVE-2022-1434
+  - CVE-2022-1473
+  - CVE-2022-0778
+  - CVE-2021-4160
+  - CVE-2021-4044
+  - CVE-2021-3712
+  - CVE-2021-3711
+  - CVE-2021-3450
+  - CVE-2021-3449
+  - CVE-2020-1971
+  - CVE-2020-1967
+  - CVE-2019-1551
+  - CVE-2019-1563
+  - CVE-2019-1547
+  - CVE-2019-1552
+  - CVE-2019-1559
+  - CVE-2018-0734
+  - CVE-2018-0735
+  - CVE-2018-0732
+  - CVE-2018-0739
+  - CVE-2017-3738
+  - CVE-2017-3737
+  - CVE-2017-3736
+  - CVE-2017-3735
+  - CVE-2017-3732
+  - CVE-2016-7055
+  - CVE-2016-7054
+  - CVE-2016-7053
+  - CVE-2016-7052
+  - CVE-2016-6309
+  - CVE-2016-6308
+  - CVE-2016-6307
+  - CVE-2016-6306
+  - CVE-2016-6304
+  - CVE-2016-6303
+  - CVE-2016-6302
+  - CVE-2016-2181
+  - CVE-2016-2178
+  - CVE-2016-2177
+  - CVE-2016-2176
+  - CVE-2016-2109
+  - CVE-2016-2108
+  - CVE-2016-2107
+  - CVE-2016-2106
+  - CVE-2016-2105
+  - CVE-2016-0800
+  - CVE-2016-0705
+  - CVE-2016-0704
+  - CVE-2016-0703
+  - CVE-2016-0701
+  - CVE-2015-3197
+  - CVE-2015-3196
+  - CVE-2015-3195
+  - CVE-2015-3194
+  - CVE-2015-3193
+  - CVE-2015-1794
+  - CVE-2015-1793
+  - CVE-2015-1792
+  - CVE-2015-1791
+  - CVE-2015-1790
+  - CVE-2015-1789
+  - CVE-2015-1788
+  - CVE-2015-0293
+  - CVE-2015-0292
+  - CVE-2015-0291
+  - CVE-2015-0290
+  - CVE-2015-0289
+  - CVE-2015-0288
+  - CVE-2015-0287
+  - CVE-2015-0286
+  - CVE-2015-0285
+  - CVE-2015-0209
+  - CVE-2015-0208
+  - CVE-2015-0207
+  - CVE-2015-0206
+  - CVE-2015-0205
+  - CVE-2015-0204
+  - CVE-2014-8275
+  - CVE-2014-3572
+  - CVE-2014-3571
+  - CVE-2014-3570
+  - CVE-2014-3569
+  - CVE-2014-3568
+  - CVE-2014-3567
+  - CVE-2014-5139
+  - CVE-2014-3512
+  - CVE-2014-3511
+  - CVE-2014-3510
+  - CVE-2014-3509
+  - CVE-2014-3507
+  - CVE-2014-3506
+  - CVE-2014-3505
+  - CVE-2014-3470
+  - CVE-2014-0224
+  - CVE-2014-0221
+  - CVE-2014-0198
+  - CVE-2014-0195
+  - CVE-2013-6450
+  - CVE-2013-6449
+  - CVE-2013-4353
+  - CVE-2013-0169
+  - CVE-2013-0166
+  - CVE-2012-2686
+  - CVE-2012-2333
+  - CVE-2012-2131
+  - CVE-2012-2110
+  - CVE-2012-0884
+  - CVE-2012-0050
+  - CVE-2011-4619
+  - CVE-2011-4577
+  - CVE-2011-4576
+  - CVE-2011-4109
+  - CVE-2011-4108
+  - CVE-2011-3210
+  - CVE-2011-3207
+  - CVE-2011-0014
+  - CVE-2010-4252
+  - CVE-2010-4180
+  - CVE-2010-3864
+  - CVE-2010-1633
+  - CVE-2010-0742
+  - CVE-2010-0740
+  - CVE-2010-0433
+  - CVE-2009-4355
+  - CVE-2009-3555
+  - CVE-2009-3245
+  - CVE-2009-1386
+  - CVE-2009-0789
+  - CVE-2009-0591
+  - CVE-2009-0590
+  - CVE-2008-5077
+  - CVE-2008-1678
+  - CVE-2008-1672
+  - CVE-2008-0891
+  - CVE-2007-5135
+  - CVE-2007-4995
+  - CVE-2006-4343
+  - CVE-2006-4339
+  - CVE-2006-3738
+  - CVE-2006-2940
+  - CVE-2006-2937
+  - CVE-2005-2969
+  - CVE-2004-0112
+  - CVE-2004-0081
+  - CVE-2004-0079
+  - CVE-2003-0851
+  - CVE-2003-0545
+  - CVE-2003-0544
+  - CVE-2003-0543
+  - CVE-2003-0147
+  - CVE-2003-0131
+  - CVE-2003-0078
+  - CVE-2002-1568
+  - CVE-2002-0659
+  - CVE-2002-0656
+  - CVE-2002-0655
+- Rack 2.2.8 → 2.2.20
+  - CVE-2024-26146
+  - CVE-2024-25126
+  - CVE-2024-26141
+- OpenResty 1.21 → 1.27.1.2 (includes nginx 1.21.4 → 1.27.1)
