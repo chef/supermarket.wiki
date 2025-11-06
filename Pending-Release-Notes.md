@@ -41,4 +41,5 @@ Minor release: dependency and security updates (PostgreSQL, Rails, Rack, Nokogir
   - CVE-2025-6170
   - CVE-2025-6021
 - OpenSSL 1.0.2zi → 3.2.4
+- OpenSSL-FIPS 2.0.16 → 3.1.2
 - OpenResty 1.21 → 1.27.1.2 (includes nginx 1.21.4 → 1.27.1)
