@@ -24,19 +24,22 @@ Minor release: dependency and security updates (PostgreSQL, Rails, Rack, Nokogir
 
 - PostgreSQL 13.18 → 13.22
   - CVE-2025-1094
-  - CVE-2025-4207
-  - CVE-2025-8713
-  - CVE-2025-8714
-  - CVE-2025-8715
 - Rails 7.0.8.7 → 7.1.5.2
-  - CVE-2025-55193
   - CVE-2025-24293
+- Rack 2.2.8 → 2.2.20
+  - CVE-2025-61919
+  - CVE-2025-61770
+  - CVE-2025-61772
+  - CVE-2025-61771
+  - CVE-2025-59830
+  - CVE-2025-46727
+  - CVE-2025-27610
 - Nokogiri 1.18.8 → 1.18.9
-  - CVE-2025-6021
-  - CVE-2025-6170
-  - CVE-2025-49794
-  - CVE-2025-49795
   - CVE-2025-49796
+  - CVE-2025-49795
+  - CVE-2025-49794
+  - CVE-2025-6170
+  - CVE-2025-6021
 - OpenSSL 1.0.2zi → 3.2.4
   - CVE-2025-9230
   - CVE-2025-9231
@@ -229,8 +232,4 @@ Minor release: dependency and security updates (PostgreSQL, Rails, Rack, Nokogir
   - CVE-2002-0659
   - CVE-2002-0656
   - CVE-2002-0655
-- Rack 2.2.8 → 2.2.20
-  - CVE-2024-26146
-  - CVE-2024-25126
-  - CVE-2024-26141
 - OpenResty 1.21 → 1.27.1.2 (includes nginx 1.21.4 → 1.27.1)
