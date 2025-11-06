@@ -17,7 +17,7 @@ Minor release: dependency and security updates (PostgreSQL, Rails, Rack, Nokogir
 - Update omnibus postgresql definition 13.18 → 13.22
 - Major OpenSSL upgrade from 1.0.2zi → 3.2.4 with FIPS plugin 3.1.2 for FIPS compliance
 - Upgrade OpenResty from 1.21 → 1.27.1.2 (includes nginx 1.21.4 → 1.27.1) with performance and security improvements
-- Upgrade Rails framework from 7.0 to 7.1 with comprehensive dependency updates
+- Upgrade Rails framework from 7.0.8 → 7.1.5.2 with comprehensive dependency updates
 - Update Ruby gems including Sprockets (4.0.3 → 4.2.2), Faraday (2.3.0 → 2.13.4), and testing frameworks
 
 ## Security
