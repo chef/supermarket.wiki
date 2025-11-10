@@ -1,4 +1,4 @@
-Release date: November 12, 2025
+Release date: November 11, 2025
 
 ## Packaging
 
